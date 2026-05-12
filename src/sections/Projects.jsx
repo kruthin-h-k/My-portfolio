@@ -10,7 +10,6 @@ const companyProjects = [
     image: "/projects/Preflex-Solutions.png",
     tags: ["HTML", "CSS", "JavaScript", "Jquery", "Figma"],
     link: "https://www.preflexsol.com/",
-    github: "#",
   },
   {
     title: "Questaero Systems",
@@ -19,7 +18,6 @@ const companyProjects = [
     image: "/projects/Questaero-Systems.png",
     tags: ["HTML", "CSS", "JavaScript", "Jquery", "Figma"],
     link: "https://www.questaero.co.in/",
-    github: "#",
   },
   {
     title: "Raghuram Hospitals",
@@ -28,7 +26,6 @@ const companyProjects = [
     image: "/projects/Raghuram-Hospitals.png",
     tags: ["HTML", "CSS", "JavaScript", "Jquery", "Figma"],
     link: "https://www.raghuramhospitals.com/",
-    github: "#",
   },
   {
     title: "Trio Apparels",
@@ -37,7 +34,6 @@ const companyProjects = [
     image: "/projects/Trio-Apparels.png",
     tags: ["HTML", "CSS", "JavaScript", "Jquery", "Figma"],
     link: "https://www.trioapparels.in/",
-    github: "#",
   },
 ];
 
@@ -48,8 +44,8 @@ const recentReactProjects = [
       "Developed a modern digital marketing agency website featuring advertising, content marketing, social media services, team showcases, and interactive UI with smooth animations and responsive design.",
     image: "/projects/Agency-AI.png",
     tags: ["ReactJS", "Tailwind CSS"],
-    link: "#",
-    github: "#",
+    link: "https://agencyai-labs.netlify.app/",
+    github: "https://github.com/kruthin-h-k/Agency-AI",
   },
   {
     title: "Modern Portfolio Website",
@@ -57,8 +53,8 @@ const recentReactProjects = [
       "Developed a modern animated portfolio website showcasing projects, skills, experience, and contact information with responsive design, smooth animations, and interactive UI using ReactJS and Tailwind CSS.",
     image: "/projects/My-Portfolio.png",
     tags: ["ReactJS", "Tailwind CSS", "Framer Motion"],
-    link: "#",
-    github: "#",
+    link: "https://kruthin-dev.netlify.app/",
+    github: "https://github.com/kruthin-h-k/My-portfolio",
   },
   {
     title: "Virtual Reality",
@@ -66,8 +62,8 @@ const recentReactProjects = [
       "Developed a modern SaaS landing page for a VR development platform featuring interactive UI, pricing plans, collaboration tools, analytics dashboard, and responsive design with smooth animations.",
     image: "/projects/Virtual-Reality.png",
     tags: ["ReactJS", "Tailwind CSS"],
-    link: "#",
-    github: "#",
+    link: "https://virtualxr.netlify.app/",
+    github: "https://github.com/kruthin-h-k/Virtual-Reality",
   },
 ];
 
@@ -121,13 +117,6 @@ const Projects = ({ showButton = true, projects = companyProjects }) => {
                     className="p-3 rounded-full glass hover:bg-primary"
                   >
                     <MoveUpRight className="w-5 h-5" />
-                  </a>
-
-                  <a
-                    href={project.github}
-                    className="p-3 rounded-full glass hover:bg-primary"
-                  >
-                    <DatabaseBackup className="w-5 h-5" />
                   </a>
                 </div>
               </div>

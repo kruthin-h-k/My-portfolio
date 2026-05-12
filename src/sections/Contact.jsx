@@ -11,20 +11,20 @@ import { FaGithub, FaLinkedin } from "react-icons/fa";
 
 import Button from "../components/Button";
 import { useState } from "react";
-// import emailjs from "../emailjs/browser";
+import emailjs from "@emailjs/browser";
 
 const contactInfo = [
   {
     icon: Mail,
     label: "Email",
     value: "kruthin10hk@gmail.com",
-    href: "mailto:kruthin10hk@gmail.com",
+    href: "mailto:kruthin10hk@gmail.com?subject=Portfolio%20Inquiry",
   },
   {
     icon: Phone,
     label: "Phone",
     value: "+916360112730",
-    href: "+916360112730",
+    href: "tel:+916360112730",
   },
   {
     icon: MapPin,
@@ -79,11 +79,12 @@ const Contact = () => {
       });
       setFormData({ name: "", email: "", message: "" });
     } catch (err) {
-      console.error("EmailJS error:", error);
+      console.error("EmailJS error:", err);
+        
       setSubmitStatus({
         type: "error",
         message:
-          error.text || "Failed to send message. Please try again later.",
+          err.text || "Failed to send message. Please try again later.",
       });
     } finally {
       setIsLoading(false);
@@ -141,12 +142,13 @@ const Contact = () => {
               <div>
                 <label
                   htmlFor="email"
-                  type="email"
                   className="block text-xl font-medium mb-2"
                 >
                   Email:
                 </label>
                 <input
+                  id="email"
+                  type="email"
                   required
                   placeholder="your@email.com"
                   value={formData.email}
@@ -216,7 +218,7 @@ const Contact = () => {
           <div className="space-y-6 animate-fade-in animation-delay-400">
             <div className="glass rounded-3xl p-8">
               <h3 className="text-3xl font-normal mb-3">Contact Information</h3>
-              <div class="h-px w-full bg-gradient-to-r from-[#20b2a6] to-transparent mb-2"></div>
+              <div className="h-px w-full bg-gradient-to-r from-[#20b2a6] to-transparent mb-2"></div>
               <div className="space-y-4">
                 {contactInfo.map((item, i) => (
                   <a

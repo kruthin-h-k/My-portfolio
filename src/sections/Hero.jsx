@@ -19,12 +19,12 @@ const socialLinks = [
   },
   {
     icon: FaGithub,
-    href: "https://github.com/yourusername",
+    href: "https://github.com/kruthin-h-k",
     label: "GitHub",
   },
   {
     icon: FaEnvelope,
-    href: "mailto:kruthin10hk@gmail.com",
+    href: "mailto:kruthin10hk@gmail.com?subject=Portfolio%20Inquiry",
     label: "Gmail",
   },
   {
@@ -112,15 +112,17 @@ const Hero = () => {
 
             {/* CTAs */}
             <div className="flex flex-wrap gap-4 animate-fade-in animation-delay-300">
-              <a href="+916360112730">
+              <a href="tel:+916360112730">
                 <Button size="lg">
                   Contact Me <ArrowRight className="w-5 h-5" />
                 </Button>
               </a>
 
-              <AnimatedBorderButton>
-                <Download className="w-5 h-5" />
-                Download CV
+              <AnimatedBorderButton asChild>
+                <a href="/Kruthin_HK_Resume.pdf" download className="flex items-center gap-2">
+                  <Download className="w-5 h-5" />
+                  Download CV
+                </a>
               </AnimatedBorderButton>
             </div>
 

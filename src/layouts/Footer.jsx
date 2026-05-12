@@ -3,7 +3,7 @@ import { FaGithub, FaLinkedin, FaEnvelope, FaPhone } from "react-icons/fa";
 const socialLinks = [
   {
     icon: FaGithub,
-    href: "https://github.com/yourusername",
+    href: "https://github.com/kruthin-h-k",
     label: "GitHub",
   },
 
@@ -15,7 +15,7 @@ const socialLinks = [
 
   {
     icon: FaEnvelope,
-    href: "mailto:kruthin10hk@gmail.com",
+    href: "mailto:kruthin10hk@gmail.com?subject=Portfolio%20Inquiry",
     label: "Gmail",
   },
 

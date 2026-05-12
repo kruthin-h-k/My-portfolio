@@ -52,7 +52,7 @@ const Navbar = () => {
         </div>
 
         {/* CTA Button */}
-        <a href="+916360112730" className="hidden md:block">
+        <a href="tel:+916360112730" className="hidden md:block">
           <Button size="sm">Contact me</Button>
         </a>
 
@@ -79,7 +79,9 @@ const Navbar = () => {
               </a>
             ))}
 
+            <a href="tel:+916360112730">
             <Button>Contact me</Button>
+            </a>
           </div>
         </div>
       )}
